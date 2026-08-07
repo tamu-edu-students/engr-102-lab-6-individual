@@ -34,11 +34,11 @@ Enter another integer: 10
 The sum of all integers from 3 to 10 is 52
 ```
 
-Example output (using inputs `29` and `102`):
+Example output (using inputs `30` and `102`):
 ```
-Enter an integer: 29
+Enter an integer: 30
 Enter another integer: 102
-The sum of all integers from 29 to 102 is 4847
+The sum of all integers from 30 to 102 is 4818
 ```
 
 
@@ -110,4 +110,4 @@ Both have the same output with no space between `num` and `:`.
 Have a question you don't see here? Email your instructor!
 
 Based upon Dr. Keyser’s Original<br/>
-Revised Summer 2025 SNR
+Revised Summer 2026 SNR
